@@ -1,5 +1,5 @@
 <a href="https://discord.com/users/191282958768799744">
-  <img align="right" src="https://lanyard.cnrad.dev/api/191282958768799744?showDisplayName=true&idleMessage=Kodluyor...&theme=dark&borderRadius=10px" />
+  <img align="right" src="https://lanyard.cnrad.dev/api/257995207956496387?showDisplayName=true&idleMessage=Kodluyor...&theme=dark&borderRadius=10px" />
 </a>
 
 ### ÇAĞRI BOZKURT 👋
